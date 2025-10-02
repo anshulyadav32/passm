@@ -1,0 +1,32 @@
+# Ignore the existing clients repository
+clients/
+
+# Ignore certificate files (contain sensitive info)
+*.pfx
+*.key
+*.crt
+*.pem
+server/dev/ssl-certs/
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore Node modules
+node_modules/
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore backup files
+*.backup.*
